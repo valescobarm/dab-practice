@@ -1,7 +1,7 @@
 resources:
   jobs:
     dab_job:
-      name: ${bundle.target}_job
+      name: job
 
       trigger:
         file_arrival:

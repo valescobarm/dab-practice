@@ -1,5 +1,5 @@
 resources:
   schemas:
     dab_schema:
-      name: ${bundle.target}_bundle
+      name: bundle
       catalog_name: ${var.catalog}
